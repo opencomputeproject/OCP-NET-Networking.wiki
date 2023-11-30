@@ -33,7 +33,7 @@ This Project is open to the public and we want to welcome all those who would li
 ### Enterprise Connectivity Solutions Sub-Project
 
 * [Mailing List](https://ocp-all.groups.io/g/OCP-ECS)
-* [Wiki](https://www.opencompute.org/wiki/Networking/Enterprise_Connectivity_Solutions_(ECS))
+* [Wiki](https://github.com/opencomputeproject/OCP-NET-ECS-Enterprise_Connectivity_Solutions/wiki)
 
 ### NIC Software Sub-Project
 
