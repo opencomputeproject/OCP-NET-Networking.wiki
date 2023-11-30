@@ -37,7 +37,7 @@ This Project is open to the public and we want to welcome all those who would li
 
 ### NIC Software Sub-Project
 
-* [Wiki](https://www.opencompute.org/wiki/Networking/NIC_Software)
+* [Wiki](https://github.com/opencomputeproject/OCP-NET-NS-NIC_Software/wiki)
 
 ### ONIE Sub-Project
 
