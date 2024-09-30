@@ -55,6 +55,9 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 :- [mailto:sonicproject@googlegroups.com Mailing List]
 :- [http://www.opencompute.org/wiki/Networking/SONIC Wiki]
 
+==OCP Marketplace==
+* [https://www.opencompute.org/products?cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B0%5D=Networking&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B1%5D=Data%20Center%20Switches&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B2%5D=Optics&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B3%5D=Aggregation%20Routers&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B4%5D=Access%20Routers&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B5%5D=Education&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B6%5D=Enterprise%20Edge%20Gateway&cloud_products%5BrefinementList%5D%5Bhardware.categories.Networking%5D%5B7%5D=Optical%20Line%20Terminals%20%28OLT%29 Networking Products]
+
 ==Regular Project Calls==
 
 This project meets 2nd Monday of the month from 10-11 AM US/Pacific via a conference call.  This call is open to the public (please check the call calendar).  
@@ -72,6 +75,7 @@ Access Code: 526-674-629
 :- minutes from past calls.
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=A2cw8dI2zW8 Sep 09, 2024]
 :- [https://www.youtube.com/watch?v=IBMp3tw7TXg Jul 08, 2024]
 :- [https://www.youtube.com/watch?v=RCCqwA6g9B8 Jun 10, 2024]
 :- [https://www.youtube.com/watch?v=bQdsS6giRcM Apr 15, 2024]
