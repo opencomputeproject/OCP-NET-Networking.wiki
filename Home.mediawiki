@@ -11,7 +11,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 ==Documents==
 
 :- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/cf9682dad2e1e654c19580df07fdbee0cab63dbc.pdf Charter]
-:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
 ==Project Leadership==
 
@@ -75,6 +75,12 @@ Access Code: 526-674-629
 :- minutes from past calls.
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=aWYNLlKTcyA May 12, 2025] ([https://docs.google.com/document/d/1Ooo6AV3QzR1kAaC9ssw0xxpUvgFfQDaymR0PgoXaPmw/edit?usp=sharing Slides])
+:- [https://www.youtube.com/watch?v=xbT0-I61LUY Apr 14, 2025] ([https://docs.google.com/document/d/1q5WU0ZugiZ5k-s3ddnx6KS6JW_orJq_x_M50BMAU7oo/edit?usp=sharing Slides])
+:- [https://www.youtube.com/watch?v=XbBMr5voDIk Apr 14, 2025]
+:- [https://www.youtube.com/watch?v=2qTMqC_5Xr0 Feb 10, 2025] ([https://docs.google.com/document/d/14HmoIWXxvDrtkYEhTBB-nJSAqykHsqelKY_k51RfX8w/edit?tab=t.0#heading=h.kniuruagbys8 Slides])
+:- [https://www.youtube.com/watch?v=lnKZAWA0DM4 Dec 09, 2024]
+:- [https://www.youtube.com/watch?v=nup07vfx1UI Oct 14, 2024]
 :- [https://www.youtube.com/watch?v=A2cw8dI2zW8 Sep 09, 2024]
 :- [https://www.youtube.com/watch?v=IBMp3tw7TXg Jul 08, 2024]
 :- [https://www.youtube.com/watch?v=RCCqwA6g9B8 Jun 10, 2024]
